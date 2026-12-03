@@ -17,9 +17,13 @@
 
 ## Beitrittsfragen
 
-1. Gewerk und Zahl der Mitarbeitenden
-2. E-Mail für den Fahrplan
-3. Was soll in 30 Tagen leichter sein? Auswahl aus mehr passende Anfragen, weniger Büro, Personal finden, weniger Aufwand fürs Marketing
+So in Skool eingerichtet am 3. Dezember 2026.
+
+1. Mit welcher E-Mail-Adresse hast du bei CopeCart gekauft? Antworttyp E-Mail. Damit gleicht Anne die Beitrittsanfrage mit dem Kauf ab.
+2. Welches Gewerk hast du und wie viele Leute arbeiten bei euch im Betrieb? Textfeld.
+3. Was soll in den nächsten 30 Tagen leichter werden? Auswahl aus Mehr passende Anfragen, Weniger Büroarbeit, Personal finden, Weniger Aufwand fürs Marketing.
+
+Skool erlaubt bei Auswahlfragen höchstens vier Antworten. Den Fall „Zu viele Anfragen“ erkennt deshalb erst der Betriebscheck.
 
 ## Zwei Spuren
 

@@ -15,6 +15,12 @@ Diese Datei pflegt Anne. Der Community Manager liest sie vor jedem Fahrplan, jed
 - Verkaufte Gründungsplätze: [Zahl, nach jedem Abgleich aktualisieren]
 - Verkauf über CopeCart, Skool im Hobby-Tarif
 
+## Skool-Gruppe
+
+- Adresse: skool.com/handwerksmaister-1093, privat, in Skool kostenlos, Beitrittsfragen an
+- Eingerichtet am 3. Dezember 2026: Beschreibung, Info-Seite, Symbol, Titelbild, sechs Kategorien, sechs Regeln, acht Kurse als Entwurf, Kurs 00 mit Ordnern und den drei Willkommen-Seiten, Sprechstunde ab 12. Januar 2027 im Kalender
+- Noch offen: angepinnte Beiträge, Termine für Gemeinsam einrichten und Fahrplan-Check, Inhalte der Seiten im Entwurf
+
 ## Termine
 
 - Sprechstunde: Dienstag 19 Uhr

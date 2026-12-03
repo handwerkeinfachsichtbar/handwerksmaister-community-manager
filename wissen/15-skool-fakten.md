@@ -18,6 +18,16 @@ Geprüft an der offiziellen Skool-Hilfe im November 2026. Skool ändert Funktion
 | Deutsche Oberfläche | Sprache folgt Browser oder Einstellung | https://help.skool.com/article/241-supported-languages-on-skool |
 | Wiedereintritt | Punkte, Level, Kursfortschritt und Beiträge kommen zurück | https://help.skool.com/article/242-how-to-make-paid-member-free |
 
+## Bei der Einrichtung am 3. Dezember 2026 gesehen
+
+- Gruppenbeschreibung höchstens 150 Zeichen, Text der Info-Seite höchstens 1000 Zeichen.
+- Regeln bestehen nur aus einem Titel mit höchstens 30 Zeichen.
+- Auswahlfragen beim Beitritt haben höchstens vier Antworten.
+- Kurse, Ordner und Seiten lassen sich als Entwurf speichern.
+- Ist der Preis in Skool kostenlos, steht auf der Info-Seite „Kostenlos“. Der Preis steht deshalb im Text der Info-Seite.
+- Bei jedem Termin lässt sich eine Erinnerung per Mail einen Tag vorher einschalten.
+- Im Einstellungsmenü sind AutoDM, Onboarding-Video, Zapier und Meta-Pixel als Pro markiert.
+
 ## Nur im Pro-Tarif
 
 AutoDM, Onboarding-Video, Zapier, Webhook, Webinar, Kündigungsvideo, mehr als ein Admin. Quelle https://help.skool.com/article/176-how-to-use-plugins und https://help.skool.com/article/74-member-roles

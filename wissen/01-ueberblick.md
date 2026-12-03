@@ -12,7 +12,7 @@ Inhaber und Büros von Bau- und Ausbaubetrieben mit 1 bis 20 Mitarbeitenden, etw
 
 ## Positionierung
 
-**Aus Baustellen wird Marketing.** Aus jeder fertigen Baustelle werden Referenz, Google-Beitrag und Social Post, die nach dem Betrieb klingen. Ohne Agentur, mit fertigen Vorlagen und einem Termin im Monat, an dem wir es gemeinsam einrichten.
+**Aus Baustellen werden Marketing und Vertrieb.** Geändert am 3. Dezember 2026, vorher „Aus Baustellen wird Marketing“. Aus jeder fertigen Baustelle werden Referenz, Google-Beitrag und Social Post, die nach dem Betrieb klingen. Ohne Agentur, mit fertigen Vorlagen und einem Termin im Monat, an dem wir es gemeinsam einrichten.
 
 Was die Community schwer kopierbar macht
 

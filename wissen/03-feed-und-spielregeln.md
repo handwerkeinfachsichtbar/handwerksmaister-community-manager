@@ -34,6 +34,8 @@ Dazu kommt einmalig ein Beitrag **Ich will ...** mit zwölf häufigen Zielen und
 - Antworten sind Erfahrungswerte, keine Rechtsberatung.
 - Antworten von Anne kommen werktags binnen zwei Tagen zu festen Zeiten.
 
+In Skool stehen die Regeln als kurze Titel, weil Skool nur 30 Zeichen erlaubt. Keine Kundendaten posten, Fragen mit Karten-ID stellen, Keine Werbung und Angebote, KI-Ergebnisse immer prüfen, Keine Rechtsberatung, Antwort binnen 2 Werktagen. Die ausführliche Fassung steht in Kurs 00 auf der Seite Spielregeln und Datenschutz.
+
 ## Was der Community Manager vorbereiten darf und was Anne entscheidet
 
 | Aufgabe | Wer | So läuft es |

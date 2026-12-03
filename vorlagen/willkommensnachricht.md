@@ -29,6 +29,6 @@ Anne
 | Weniger Büro | X-03 Sprachnachricht wird Text |
 | Personal finden | M-14 Social-Media-Beiträge aus Projekten, Personal-Karten kommen später |
 | Weniger Aufwand fürs Marketing | X-02 Fotos von jeder Baustelle |
-| Zu viele Anfragen | V-03 Sofort-Antwort auf jede Anfrage |
+| Zu viele Anfragen (nicht in der Beitrittsfrage, nur aus dem Betriebscheck) | V-03 Sofort-Antwort auf jede Anfrage |
 
 Die Viertelstunde ist eine grobe Orientierung für das erste Ergebnis, kein Versprechen. Wenn Anne sie nicht nennen will, den Satz streichen.

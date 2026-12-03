@@ -4,7 +4,7 @@
 
 Titel: Start hier
 
-Willkommen bei den handwerksmAIstern. Hier setzen Handwerksbetriebe Schritt für Schritt Aufgaben mit KI um, angefangen beim Marketing. Aus Baustellen wird Marketing.
+Willkommen bei den handwerksmAIstern. Hier setzt du Schritt für Schritt Aufgaben mit KI um, angefangen beim Marketing. Aus Baustellen werden Marketing und Vertrieb.
 
 So fängst du an. Mach den Betriebscheck, dann bekommst du deinen Fahrplan mit drei Karten. [LINK] Danach geht es in Kurs 00 mit der Startstrecke weiter, dort richtest du auch dein Wissenspaket ein. Stell dich in Vorstellen kurz vor und nenn deine erste Karte.
 
