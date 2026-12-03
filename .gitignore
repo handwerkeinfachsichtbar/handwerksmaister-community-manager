@@ -1,0 +1,7 @@
+# Mitgliederdaten und Entwürfe nicht ins Git
+eingang/*
+!eingang/README.md
+ausgang/*
+!ausgang/README.md
+.claude/settings.local.json
+.DS_Store
