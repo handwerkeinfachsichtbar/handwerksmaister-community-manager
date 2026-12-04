@@ -14,6 +14,7 @@ Diese Datei pflegt Anne. Der Community Manager liest sie vor jedem Fahrplan, jed
 - Monatspreis: 59 Euro für die ersten 50 Gründungsmitglieder, danach 79 Euro, jeweils netto zuzüglich Umsatzsteuer
 - Verkaufte Gründungsplätze: [Zahl, nach jedem Abgleich aktualisieren]
 - Verkauf über CopeCart, Skool im Hobby-Tarif
+- CopeCart-Produkte angelegt am 4. Dezember 2026, beide als Abo monatlich, netto, Typ Dienstleistung mit digitalen Inhalten, nur für Unternehmen (Kundentyp seit 4. Dezember 2026), Status in Prüfung, SEPA-Lastschrift kommt erst nach der Verifizierung des CopeCart-Kontos dazu: Gründungsmitgliedschaft 59 Euro, begrenzt auf 50 Stück, https://www.copecart.com/products/2f9edd0b/checkout, und Mitgliedschaft 79 Euro, unbegrenzt, https://www.copecart.com/products/56473c41/checkout
 
 ## Skool-Gruppe
 
