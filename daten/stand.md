@@ -17,15 +17,15 @@ Diese Datei pflegt Anne. Der Community Manager liest sie vor jedem Fahrplan, jed
 
 ## Skool-Gruppe
 
-- Adresse: skool.com/handwerksmaister-1093, privat, in Skool kostenlos, Beitrittsfragen an
+- Adresse: skool.com/handwerksmaister-1093, privat, in Skool kostenlos, Beitrittsfragen an, Reiter Karte mit den Wohnorten der Mitglieder ausgeblendet
 - Eingerichtet am 3. Dezember 2026: Beschreibung, Info-Seite, Symbol, Titelbild, sechs Kategorien, sechs Regeln, acht Kurse als Entwurf, Kurs 00 mit Ordnern und den drei Willkommen-Seiten, Sprechstunde ab 12. Januar 2027 im Kalender
-- Noch offen: angepinnte Beiträge, Termine für Gemeinsam einrichten und Fahrplan-Check, Inhalte der Seiten im Entwurf
+- Noch offen: angepinnte Beiträge, Inhalte der Seiten im Entwurf
 
 ## Termine
 
 - Sprechstunde: Dienstag 19 Uhr
-- Gemeinsam einrichten im laufenden Monat: [Datum, Uhrzeit]
-- Fahrplan-Check im laufenden Monat: [Datum, Uhrzeit]
+- Gemeinsam einrichten: jeden zweiten Mittwoch im Monat, 18 Uhr, 90 Minuten, erster Termin 13. Januar 2027
+- Fahrplan-Check: jeden vierten Dienstag im Monat, 20 Uhr, 30 Minuten direkt nach der Sprechstunde, erster Termin 26. Januar 2027
 
 ## Karte des Monats
 

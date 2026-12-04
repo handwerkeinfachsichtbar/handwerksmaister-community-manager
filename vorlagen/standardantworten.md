@@ -2,9 +2,9 @@
 
 Grundlage für den Skill antwortentwurf. Platzhalter in eckigen Klammern immer konkret füllen. Nie unverändert verschicken, mindestens ein Satz geht auf die Frage ein.
 
-## 1 Steht schon in der Karte
+## 1 Steht schon in der Aufgabe
 
-Das steht in Karte [ID Name] im Abschnitt Stolpersteine. [Ein Satz zur Lösung.] Sag Bescheid, ob es damit klappt.
+Das steht in Aufgabe [ID Name] im Abschnitt Stolpersteine. [Ein Satz zur Lösung.] Sag Bescheid, ob es damit klappt.
 
 ## 2 Braucht den Bildschirm
 
@@ -22,17 +22,17 @@ Danke für deine Frage. Ich habe den Beitrag entfernt, weil darauf Daten von dei
 
 Das geht über die Community hinaus, weil es um [dein eigenes System, deine Handwerkersoftware, dein Konto bei Anbieter X] geht. Dabei hilft dir am besten [der Support des Anbieters, die Person, die deine Website betreut]. Was du aus der Community dafür nutzen kannst, steht in [ID Name].
 
-## 6 Lücke in der Karte
+## 6 Lücke in der Aufgabe
 
-Danke, das ist eine Lücke in der Karte [ID]. [Kurze Antwort auf die Frage.] Ich ergänze das bis Monatsende in der Karte und sage hier Bescheid.
+Danke, das ist eine Lücke in der Aufgabe [ID]. [Kurze Antwort auf die Frage.] Ich ergänze das bis Monatsende in der Aufgabe und sage hier Bescheid.
 
 ## 7 Rechtsfrage
 
 Das kann ich dir nicht verbindlich beantworten, weil es eine Rechtsfrage ist. In [ID Name] steht, worauf wir in der Community achten. Für deinen Fall frag bitte deine Datenschutzberatung, deine Steuerberatung oder die Rechtsberatung deiner Handwerkskammer.
 
-## 8 Karte kommt später
+## 8 Aufgabe kommt später
 
-Dafür gibt es eine Karte, die mit der nächsten Welle kommt. Bis dahin hilft dir [ID Name], weil [ein Satz]. Ich sage dir Bescheid, wenn die Karte online ist.
+Dafür gibt es eine Aufgabe, die mit der nächsten Welle kommt. Bis dahin hilft dir [ID Name], weil [ein Satz]. Ich sage dir Bescheid, wenn die Aufgabe online ist.
 
 ## 9 Kündigung oder Geld
 

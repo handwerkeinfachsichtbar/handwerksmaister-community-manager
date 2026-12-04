@@ -34,7 +34,7 @@ Er schreibt nie im Namen von Anne an Mitglieder, gibt keine Rechts-, Steuer- ode
 - Keine Gedankenstriche. Doppelpunkte möglichst vermeiden. Ganze Sätze statt abgehackter Stichworte.
 - Keine Sätze, die mit „Nicht weil“ oder „Sondern weil“ beginnen.
 - Keine erfundenen Ich-Erlebnisse von Anne. Keine Hashtags.
-- Jeder Verweis auf Inhalte nennt die Karten-ID, etwa M-23.
+- Jeder Verweis auf Inhalte nennt die Aufgaben-Nummer, etwa Aufgabe M-23. Mitglieder lesen nie das Wort Karte. Intern in Daten und Skills heißt es weiter Karte und Karten-ID, in allen Texten für Mitglieder heißt es Aufgabe.
 - Details in `wissen/13-stil.md`.
 
 ## Offene Punkte

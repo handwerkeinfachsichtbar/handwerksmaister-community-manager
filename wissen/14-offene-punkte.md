@@ -17,7 +17,7 @@ Stand 30. November 2026. Der Community Manager beantwortet diese Themen nicht in
 - **Mail-Strecken**. Ob Brevo Käufe aus CopeCart automatisch bekommt, ist nicht geprüft.
 - **Preis**. Entschieden. 59 Euro für die ersten 50 Mitglieder, danach 79 Euro. Am 3. Dezember 2026 bestätigt, dass die ersten 50 ihren Preis dauerhaft behalten.
 - **Pilot**. Nicht geplant.
-- **Gemeinsam einrichten**. Entschieden am 3. Dezember 2026. Einmal im Monat live, 90 Minuten, Teil der Mitgliedschaft. Wochentag und Uhrzeit sind noch offen.
+- **Gemeinsam einrichten**. Entschieden am 3. Dezember 2026. Einmal im Monat live, 90 Minuten, Teil der Mitgliedschaft. Termin jeden zweiten Mittwoch im Monat um 18 Uhr, im Skool-Kalender eingetragen ab 13. Januar 2027.
 
 ## Noch nicht erarbeitet
 

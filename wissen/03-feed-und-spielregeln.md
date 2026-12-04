@@ -28,7 +28,7 @@ Dazu kommt einmalig ein Beitrag **Ich will ...** mit zwölf häufigen Zielen und
 ## Spielregeln
 
 - Keine Kundendaten, Adressen oder Namen in Beiträgen und Bildschirmfotos.
-- Fragen mit Karten-ID stellen, dann findet sie auch der Nächste.
+- Fragen mit Aufgaben-Nummer, dann findet sie auch der Nächste.
 - Keine Werbung und keine Direktnachrichten mit Angeboten.
 - KI-Ergebnisse werden vor Veröffentlichung geprüft, auch die, die hier geteilt werden.
 - Antworten sind Erfahrungswerte, keine Rechtsberatung.

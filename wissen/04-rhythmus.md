@@ -8,11 +8,11 @@ Die Termine bleiben jeden Monat gleich, das Thema wandert. Mitglieder steigen zu
 |---|---|---|
 | 1 | Dienstag 19 Uhr Sprechstunde, 60 Minuten | Wochenthema Sichtbar werden. Am Montag davor erscheint die Karte des Monats als Beitrag, in der Sprechstunde gibt es dazu 15 Minuten Impuls |
 | 2 | Dienstag 19 Uhr Sprechstunde | Wochenthema Kunden gewinnen und halten |
-| 2 | Gemeinsam einrichten, 90 Minuten | Alle richten die Karte des Monats gleichzeitig ein. Die Aufzeichnung wird später Umsetzungsvideo |
+| 2 | Gemeinsam einrichten, Mittwoch 18 Uhr, 90 Minuten | Alle richten die Karte des Monats gleichzeitig ein. Die Aufzeichnung wird später Umsetzungsvideo |
 | 3 | Dienstag 19 Uhr Sprechstunde | Wochenthema Büro und Baustelle |
 | 3 | Geschafft-Woche ohne Termin | Mitglieder teilen Ergebnisse in Geschafft |
 | 4 | Dienstag 19 Uhr Sprechstunde | Wochenthema Automatisieren und Vernetzen |
-| 4 | Fahrplan-Check, 30 Minuten in der Gruppe | Rückblick und nächster Meilenstein, ersetzt Einzelgespräche |
+| 4 | Fahrplan-Check, Dienstag 20 Uhr direkt nach der Sprechstunde, 30 Minuten in der Gruppe | Rückblick und nächster Meilenstein, ersetzt Einzelgespräche |
 
 Gibt es eine fünfte Woche, ist die Sprechstunde offen ohne Thema.
 

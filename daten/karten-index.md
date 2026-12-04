@@ -1,6 +1,6 @@
 # Karten-Index
 
-Alle 56 eigenen Prozesskarten mit Ort in Skool. Teilprozesse und Varianten stehen bei ihrer Elternkarte. Erzeugt am 2026-12-02 aus der Datenbasis, nicht von Hand ändern.
+Alle 56 eigenen Prozesskarten mit Ort in Skool. Teilprozesse und Varianten stehen bei ihrer Elternkarte. Erzeugt am 2026-12-03 aus der Datenbasis, nicht von Hand ändern.
 
 ## Kurs 02 Sichtbar werden
 

@@ -6,7 +6,7 @@ Titel: Start hier
 
 Willkommen bei den handwerksmAIstern. Hier setzt du Schritt für Schritt Aufgaben mit KI um, angefangen beim Marketing. Aus Baustellen werden Marketing und Vertrieb.
 
-So fängst du an. Mach den Betriebscheck, dann bekommst du deinen Fahrplan mit drei Karten. [LINK] Danach geht es in Kurs 00 mit der Startstrecke weiter, dort richtest du auch dein Wissenspaket ein. Stell dich in Vorstellen kurz vor und nenn deine erste Karte.
+So fängst du an. Mach den Betriebscheck, dann bekommst du deinen Fahrplan mit drei Aufgaben. [LINK] Danach geht es in Kurs 00 mit der Startstrecke weiter, dort richtest du auch dein Wissenspaket ein. Stell dich in Vorstellen kurz vor und nenn deine erste Aufgabe.
 
 [VIDEO ORIENTIERUNG]
 
@@ -17,13 +17,13 @@ Titel: Spielregeln
 Damit hier alle gut arbeiten können, gelten ein paar Regeln.
 
 1. Keine Kundendaten, Adressen oder Namen in Beiträgen und Bildschirmfotos.
-2. Stell Fragen mit Karten-ID, dann findet sie auch der Nächste.
+2. Stell Fragen mit Aufgaben-Nummer, dann findet sie auch der Nächste.
 3. Keine Werbung und keine Direktnachrichten mit Angeboten.
 4. Prüf KI-Ergebnisse vor jeder Veröffentlichung, auch die, die du hier teilst.
 5. Antworten hier sind Erfahrungswerte und keine Rechtsberatung.
 6. Ich antworte werktags binnen zwei Tagen zu festen Zeiten.
 
-Was zur Community gehört, sind Antworten zu allen Karten, die Sprechstunde, die monatlichen Termine, alle Vorlagen und die Aktualisierung der Karten. Nicht dazu gehören Einrichtung per Fernwartung, Website-Technik, Support für Handwerkersoftware, Rechts-, Datenschutz- und Steuerberatung und Inhalte, die ich für deinen Betrieb schreibe.
+Was zur Community gehört, sind Antworten zu allen Aufgaben, die Sprechstunde, die monatlichen Termine, alle Vorlagen und die Aktualisierung der Aufgaben. Nicht dazu gehören Einrichtung per Fernwartung, Website-Technik, Support für Handwerkersoftware, Rechts-, Datenschutz- und Steuerberatung und Inhalte, die ich für deinen Betrieb schreibe.
 
 ## Angepinnt 3 Diese Woche
 
@@ -31,14 +31,14 @@ Titel: Diese Woche, [Datum]
 
 Sprechstunde am Dienstag um 19 Uhr, Thema [Wochenthema]. Stell deine Fragen gern vorher in Frage zur Umsetzung.
 [Weitere Termine]
-Karte des Monats ist [ID Name]. [Ein Satz]
+Aufgabe des Monats ist [ID Name]. [Ein Satz]
 [Woche 3: Diese Woche ist Geschafft-Woche. Zeig, was du umgesetzt hast, auch wenn es klein ist.]
 
 ## Ich will ...
 
 Titel: Ich will ...
 
-Hier findest du für häufige Ziele die passende Karte.
+Hier findest du für häufige Ziele die passende Aufgabe.
 
 - Ich will bei Google besser gefunden werden. M-01 [LINK]
 - Ich will regelmäßig etwas auf Google posten. M-02 [LINK]
@@ -57,22 +57,22 @@ Hier findest du für häufige Ziele die passende Karte.
 
 Titel: [Was ändert sich, in einem Satz]
 
-[Was ändert sich?] [Wen betrifft es, mit Karten-IDs?] [Was musst du tun, oder ist die Karte schon angepasst?]
+[Was ändert sich?] [Wen betrifft es, mit Aufgaben-Nummern?] [Was musst du tun, oder ist die Aufgabe schon angepasst?]
 
 ## Vorlage Vorstellen
 
-Gewerk, Zahl der Mitarbeitenden, Region, meine erste Karte aus dem Fahrplan, und was in 30 Tagen leichter sein soll.
+Gewerk, Zahl der Mitarbeitenden, Region, meine erste Aufgabe aus dem Fahrplan, und was in 30 Tagen leichter sein soll.
 
 ## Vorlage Frage zur Umsetzung
 
-Karten-ID, was ich gemacht habe, was passiert ist, Bildschirmfoto ohne Kundendaten.
+Aufgaben-Nummer, was ich gemacht habe, was passiert ist, Bildschirmfoto ohne Kundendaten.
 
 ## Vorlage Geschafft
 
-Karten-ID, erreichte Stufe, Minuten vorher und nachher, so wie ich sie selbst gestoppt habe, ein Tipp für die anderen.
+Aufgaben-Nummer, erreichte Stufe, Minuten vorher und nachher, so wie ich sie selbst gestoppt habe, ein Tipp für die anderen.
 
 ## Live und Aufzeichnungen
 
 Titel: [Art] vom [Datum]: [Thema]
 
-[Zwei Sätze, worum es ging.] Drei Dinge zum Mitnehmen. Zeitmarken mit Karten-IDs. Link zur Aufzeichnung.
+[Zwei Sätze, worum es ging.] Drei Dinge zum Mitnehmen. Zeitmarken mit Aufgaben-Nummern. Link zur Aufzeichnung.
