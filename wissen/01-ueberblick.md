@@ -28,7 +28,7 @@ Erweitert wird nur entlang der Ketten, die beim Marketing starten, also Bewertun
 ## Angebot und Preis
 
 - Nur die Community, ohne Pakete mit anderen Leistungen.
-- 59 Euro im Monat für die ersten 50 Mitglieder, danach 79 Euro, monatlich kündbar. Gründungsmitglieder behalten ihren Preis. Entschieden am 2. Dezember 2026.
+- 59 Euro im Monat für die ersten 50 Mitglieder, danach 79 Euro, jeweils netto zuzüglich Umsatzsteuer, monatlich kündbar. Gründungsmitglieder behalten ihren Preis. Entschieden am 2. Dezember 2026.
 - Verkauf über CopeCart in Euro. Die Skool-Gruppe läuft im Hobby-Tarif, Zugang per Einladung durch Anne.
 - Wer kündigt und wiederkommt, findet in Skool Punkte, Level und Kursfortschritt wieder.
 

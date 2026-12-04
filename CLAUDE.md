@@ -8,7 +8,7 @@ Stand 30. November 2026. Grundlage sind eine Prozessanalyse mit 93 Aufgaben und 
 
 - Name der Community ist **handwerksmAIster**. Das Angebot ist nur die Community, ohne Paket mit Einrichtung, Workbooks oder Workshops.
 - Positionierung: **Aus Baustellen werden Marketing und Vertrieb.** Aus jeder fertigen Baustelle werden Referenz, Google-Beitrag und Social Post, die nach dem Betrieb klingen. Ohne Agentur, mit fertigen Vorlagen und einem Termin im Monat, an dem alle gemeinsam einrichten.
-- Preis 59 Euro im Monat für die ersten 50 Mitglieder als Gründungspreis, danach 79 Euro. Gründungsmitglieder behalten ihren Preis. Verkauf über **CopeCart** in Euro, die Skool-Gruppe läuft im **Hobby-Tarif**. Zugang per Einladung in Skool, Kündigungen werden von Hand entfernt.
+- Preis 59 Euro im Monat für die ersten 50 Mitglieder als Gründungspreis, danach 79 Euro, jeweils netto zuzüglich Umsatzsteuer. Gründungsmitglieder behalten ihren Preis. Verkauf über **CopeCart** in Euro, die Skool-Gruppe läuft im **Hobby-Tarif**. Zugang per Einladung in Skool, Kündigungen werden von Hand entfernt.
 - Erfolg zählt in umgesetzten Aufgaben, nicht in Videos, Likes oder Lektionen.
 - Grundsätze: Umsetzung vor Wissenskonsum, Standardisieren vor Automatisieren, menschliche Kontrolle vor Automatik, Orientierung vor Informationsmenge.
 

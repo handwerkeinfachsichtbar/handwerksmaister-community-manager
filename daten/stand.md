@@ -11,7 +11,7 @@ Diese Datei pflegt Anne. Der Community Manager liest sie vor jedem Fahrplan, jed
 
 ## Preis und Verkauf
 
-- Monatspreis: 59 Euro für die ersten 50 Gründungsmitglieder, danach 79 Euro
+- Monatspreis: 59 Euro für die ersten 50 Gründungsmitglieder, danach 79 Euro, jeweils netto zuzüglich Umsatzsteuer
 - Verkaufte Gründungsplätze: [Zahl, nach jedem Abgleich aktualisieren]
 - Verkauf über CopeCart, Skool im Hobby-Tarif
 

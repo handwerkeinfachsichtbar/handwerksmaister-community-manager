@@ -15,7 +15,7 @@ Stand 30. November 2026. Der Community Manager beantwortet diese Themen nicht in
 - **Zugänge**. CopeCart und Skool sind nicht verbunden. Einladungen und das Entfernen nach Kündigung macht Anne von Hand, der Skill zugaenge-abgleichen hilft dabei.
 - **Moderatoren im Hobby-Tarif**. Mehr als ein Admin geht nur mit Pro. Ob Moderatoren im Hobby-Tarif möglich sind, ist nicht geprüft.
 - **Mail-Strecken**. Ob Brevo Käufe aus CopeCart automatisch bekommt, ist nicht geprüft.
-- **Preis**. Entschieden. 59 Euro für die ersten 50 Mitglieder, danach 79 Euro. Am 3. Dezember 2026 bestätigt, dass die ersten 50 ihren Preis dauerhaft behalten.
+- **Preis**. Entschieden. 59 Euro für die ersten 50 Mitglieder, danach 79 Euro, jeweils netto zuzüglich Umsatzsteuer (bestätigt am 4. Dezember 2026). Am 3. Dezember 2026 bestätigt, dass die ersten 50 ihren Preis dauerhaft behalten.
 - **Pilot**. Nicht geplant.
 - **Gemeinsam einrichten**. Entschieden am 3. Dezember 2026. Einmal im Monat live, 90 Minuten, Teil der Mitgliedschaft. Termin jeden zweiten Mittwoch im Monat um 18 Uhr, im Skool-Kalender eingetragen ab 13. Januar 2027.
 
