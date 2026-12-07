@@ -20,7 +20,9 @@ Diese Datei pflegt Anne. Der Community Manager liest sie vor jedem Fahrplan, jed
 
 - Adresse: skool.com/handwerksmaister-1093, privat, in Skool kostenlos, Beitrittsfragen an, Reiter Karte mit den Wohnorten der Mitglieder ausgeblendet
 - Eingerichtet am 3. Dezember 2026: Beschreibung, Info-Seite, Symbol, Titelbild, sechs Kategorien, sechs Regeln, acht Kurse als Entwurf, Kurs 00 mit Ordnern und den drei Willkommen-Seiten, Sprechstunde ab 12. Januar 2027 im Kalender
-- Noch offen: angepinnte Beiträge, Inhalte der Seiten im Entwurf
+- Betriebscheck: liegt als versteckte Seite unter https://www.handwerk-einfach-sichtbar.de/betriebscheck/ (noindex, nur über Skool verlinkt, online sobald der Pull Request der Website zusammengeführt ist). Kommt bei jedem Build der Werkstatt automatisch in die Website, danach in der Website committen
+- Kurs 00: Seite Dein Betriebscheck am 4. Dezember 2026 befüllt, weiter Entwurf
+- Noch offen: angepinnte Beiträge (Text für Start hier liegt in `vorlagen/start-hier.md`, Video fehlt noch), Inhalte der übrigen Seiten im Entwurf
 
 ## Termine
 

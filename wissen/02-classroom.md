@@ -15,7 +15,7 @@ Regeln für Wachstum
 Zugang Offen, Start. Für alle am ersten Tag. Zeigt den Weg, nicht den Inhalt.
 
 - Ordner **Willkommen**: So funktioniert die Community, Spielregeln und Datenschutz, So bekommst du Hilfe
-- Ordner **Betriebscheck**: Schnellcheck in 5 Minuten, Tiefencheck für Fortgeschrittene
+- Ordner **Betriebscheck**: Dein Betriebscheck (am 4. Dezember 2026 befüllt, Entwurf, verlinkt auf https://www.handwerk-einfach-sichtbar.de/betriebscheck/, vorher „Schnellcheck in 5 Minuten“), Tiefencheck für Fortgeschrittene (noch leer, einen Tiefencheck gibt es noch nicht)
 - Ordner **Startstrecke**: Tag 1 Konto und erste Aufgabe, Woche 1 Wissenspaket, Woche 2 erste feste Vorlage, Woche 3 und 4 zweite Karte und Rückblick
 - Ordner **Dein Fahrplan**: So liest du deinen Fahrplan, Wiedereinstieg in 15 Minuten
 

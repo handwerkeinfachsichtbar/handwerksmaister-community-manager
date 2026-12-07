@@ -4,7 +4,8 @@ Kurz, freundlich, ohne schlechtes Gewissen. Jede Nachricht hat genau eine nächs
 
 ## Tag 3, Betriebscheck noch nicht gemacht
 
-Hallo [Vorname], kurze Erinnerung an deinen Betriebscheck. Danach weißt du, mit welcher Aufgabe du anfangen solltest, und musst dich nicht durch alles klicken. [LINK BETRIEBSCHECK]
+Hallo [Vorname], kurze Erinnerung an deinen Betriebscheck. Danach weißt du, mit welcher Aufgabe du anfangen solltest, und musst dich nicht durch alles klicken.
+https://www.handwerk-einfach-sichtbar.de/betriebscheck/
 
 ## Tag 10, noch keine erste Aufgabe gemeldet
 
@@ -16,7 +17,7 @@ Hallo [Vorname], drei Wochen bist du jetzt dabei. Wenn du schon etwas aus einer 
 
 ## Nach 60 Tagen ohne Meldung
 
-Hallo [Vorname], bei dir war in letzter Zeit sicher viel los. Ich würde gern mit dir schauen, ob dein Fahrplan noch passt. Komm doch zum nächsten Fahrplan-Check am [Datum]. Wenn das nicht klappt, ist [ID Name] ein guter Wiedereinstieg in einer Viertelstunde.
+Hallo [Vorname], bei dir war in letzter Zeit sicher viel los. Ich würde gern mit dir schauen, ob dein Fahrplan noch passt. Komm doch zum nächsten Fahrplan-Check am [Datum]. Wenn das nicht klappt, ist Aufgabe [ID Name] ein guter Wiedereinstieg.
 
 ## Monatliche Abfrage ohne Meldung
 
